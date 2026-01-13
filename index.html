@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DEZIRE COLLECTION’S by Karthik</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>DEZIRE COLLECTION’S</h1>
+  <p>by Karthik</p>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#cart">Cart</a>
+    <a href="#contact">Order</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Wear Your Dezire</h2>
+  <p>Premium Fashion For Everyone</p>
+</section>
+
+<section id="shop" class="products">
+<h2>Shop Now</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<h3>Women Kurti</h3>
+<p>₹899</p>
+<button onclick="addToCart('Women Kurti - ₹899')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47">
+<h3>Men Shirt</h3>
+<p>₹799</p>
+<button onclick="addToCart('Men Shirt - ₹799')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf">
+<h3>Kids Wear</h3>
+<p>₹699</p>
+<button onclick="addToCart('Kids Wear - ₹699')">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<section id="cart" class="contact">
+<h2>Your Cart</h2>
+<ul id="cartList"></ul>
+<button class="btn" onclick="sendWhatsApp()">Proceed to WhatsApp</button>
+</section>
+
+<section id="contact" class="contact">
+<h2>Pay via UPI</h2>
+<p>UPI ID: dezire@upi</p>
+</section>
+
+<footer>
+<p>© 2026 Dezire Collection’s by Karthik</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
